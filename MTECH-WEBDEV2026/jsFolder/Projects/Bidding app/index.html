@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>Bid App</title>
+
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="left-column">
+
+            <h1>Bid App</h1>
+            <div class = bid-display-box>
+                <h2>Bidder 1</h2>
+                    <p id="display-bid1">0</p>
+                <h2>Bidder 2</h2>
+                    <p id="display-bid2">0</p>
+            </div>
+
+            <div class="input-container">
+                <div class="input-group">
+                    <label for="bid1">Bidder 1:
+                    <input type="text" id="bid1">
+                    <button>Place Bid</button>
+                </div>
+                <div class="input-group">
+                    <label for="bid1">Bidder 2:
+                    <input type="text" id="bid2">
+                    <button>Place Bid</button>
+                </div>
+            </div>
+
+            <button class="clear-btn">Clear Bids</button>
+
+            <div class="highest-bidder-box">
+                <h2>Highest Bidder:</h2>
+                <p id="winner-text"></p>
+            </div>
+        </div>
+
+        <div class="bid-history">
+            <h2>Bid History:</h2>
+            <div id="history-log"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

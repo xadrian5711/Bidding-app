@@ -1,0 +1,41 @@
+body {
+    background-color: rgb(225, 225, 156);
+}
+.main-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+.bid-display-box {
+    border: 1px solid black;
+    background-color: rgb(129, 129, 204);
+    width: 300px;
+    padding: 20px;
+    margin: 10px;
+}
+
+.clear-btn {
+    margin-top: 10px;
+}
+
+.highest-bidder-box {
+    background-color: white;
+    border: 1px solid black;
+    width: 300px;
+    margin: 10px;
+    padding: 20px;
+
+}
+.bid-history {
+    background-color: white;
+    border: 1px solid black;
+    width: 200px;            /* Set a specific width */
+    min-height: 400px;       /* Set a minimum height to make it a long rectangle */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;  /* Stack the history text vertically */
+    justify-content: flex-start; /* Start text at the top */
+    margin-top: auto;
+}
